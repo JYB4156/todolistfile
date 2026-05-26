@@ -1,0 +1,98 @@
+* {box-sizing: border-box;}
+
+body {
+  background-color: #f4f4f4;
+  font-family: Arial;
+}
+
+.app {
+  width: 500px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input[type='text'] {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+  background: #2E3A2F;
+  border:none;
+  border-radius: 5px;
+  color:#fff;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+/* 텍스트 영역 고정 */
+.todo-text {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 수정 input 고정 */
+.todo-edit-input {
+  flex: 1;
+  padding: 8px;
+}
+
+/* 버튼 영역 고정 */
+.todo-buttons {
+  display: flex;
+  gap: 5px;
+  flex-shrink: 0;
+}
+
+.app h1 {color: #2E3A2F;}
+form input {border:1px solid #2E3A2F; border-radius: 5px;}
+
+input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 체크됐을 때 */
+input[type="checkbox"]:checked {
+  background-color: #2E3A2F;
+  border-color: #2E3A2F;
+}
+
+/* 체크 표시 (V) */
+input[type="checkbox"]:checked::after {
+  content: "✓";
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+input:focus {border:1px solid #2E3A2F;outline: none;}
+
+.cr1 {border: 1px solid #2E3A2F; background: none; color: #2E3A2F;}
+.cr2 {border:1px solid #810e0e; background: none; color: #810e0e;}
